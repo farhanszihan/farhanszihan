@@ -222,6 +222,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:000000&height=160&section=footer&text=Thanks%20for%20visiting&fontColor=FFFFFF&fontSize=30&fontAlignY=70" width="100%" alt="Thanks for visiting" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:000000&height=160&section=footer&text=Thank%20You&fontColor=FFFFFF&fontSize=30&fontAlignY=70" width="100%" alt="Thanks for visiting" />
 
 </div>
