@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:D4AF37&height=200&section=header&text=Farhan%20Sadid%20Zihan&fontColor=FFFFFF&fontSize=46&fontAlignY=36" width="100%" alt="Farhan Sadid Zihan" />
 
-### Research · Code · Startups
+### Research · Code · Startups · Opportunities
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-000000?style=for-the-badge&logo=googlescholar&logoColor=D4AF37)](https://scholar.google.com/citations?user=U_pczgQAAAAJ&hl=en)
 [![Academia.edu](https://img.shields.io/badge/Academia.edu-000000?style=for-the-badge&logo=academia&logoColor=D4AF37)](https://independent.academia.edu/FarhanSadidZihan)
@@ -39,6 +39,91 @@
 - [8raise](https://8raise.com)
 - [Startup Factory Hub](https://startupfactoryhub.com)
 - [Blossom Perks](https://library.blossom.sa/perks)
+- [F6S](https://www.f6s.com/)
+
+---
+
+## 🎯 Opportunity Finder
+
+<details open>
+<summary><b>🎓 Scholarships</b></summary>
+<br>
+
+- [Global Scholarships (full-funding bachelor’s)](https://globalscholarships.com/scholarship-search/bachelors/full-funding/)
+- [Scholarship Union](https://scholarshipunion.com/)
+- [Bright Scholarship](https://brightscholarship.com/)
+- [Fully Scholarships](https://fullyscholarships.com/)
+- [Scholarships365](https://scholarships365.info)
+- [Scholarships Corner](https://scholarshipscorner.website/)
+
+</details>
+
+<details>
+<summary><b>🌍 Youth Opportunity Boards</b></summary>
+<br>
+
+- [Youth Opportunities](https://www.youthop.com/)
+- [Opportunities Circle](https://www.opportunitiescircle.com/)
+- [Opportunities Corners](https://opportunitiescorners.com/)
+- [Opportunity Desk](https://opportunitydesk.org)
+- [Opportunities for Youth: leadership](https://opportunitiesforyouth.org/?s=leader)
+- [Atlas Opportunities](https://atlasopportunities.com/opportunities)
+- [Opportunities Pedia](https://opportunitiespedia.com/)
+
+</details>
+
+<details>
+<summary><b>🏫 High School & Summer Programs</b></summary>
+<br>
+
+- [Collegize Summer Program Finder](https://www.collegize.ai/tools/activities-profile/summer-program-finder)
+- [High School Opportunity](https://highschoolopportunity.org)
+- [Global Leadership Adventures](https://experiencegla.com/)
+- [AlgoEd](https://www.algoed.co)
+- [Standout Search](https://www.standoutsearch.com)
+
+</details>
+
+<details>
+<summary><b>🏆 Hackathons, Competitions & Business Clubs</b></summary>
+<br>
+
+- [Hack-Nation](https://hack-nation.ai)
+- [DECA](https://www.deca.org/)
+- [FBLA](https://www.fbla.org)
+
+</details>
+
+<details>
+<summary><b>🎤 Events & Conferences</b></summary>
+<br>
+
+- [Free Conference Alerts: Dhaka](https://www.freeconferencealerts.com/dhaka)
+- [WYF Fest Events](https://wyffest.com/en/events)
+
+</details>
+
+<details>
+<summary><b>💼 Career Experience</b></summary>
+<br>
+
+- [Forage](https://www.theforage.com/)
+
+</details>
+
+<details>
+<summary><b>🧭 More to Explore</b></summary>
+<br>
+
+- [Global Youth Ambassador](https://globalyouthambassador.com/)
+- [YEFA](https://yefa.org/)
+- [Glorno Global](https://linktr.ee/glornoglobal)
+- [Talem](https://talem.org)
+- [Montessoriline](https://montessoriline.com/)
+- [Snow Day](https://www.snow.day/)
+- [EAE International (login)](https://my.eae.international/#/login)
+
+</details>
 
 ---
 
@@ -98,6 +183,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:000000&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,100:000000&height=160&section=footer&text=Thanks%20for%20visiting&fontColor=FFFFFF&fontSize=30&fontAlignY=70" width="100%" alt="Thanks for visiting" />
 
 </div>
