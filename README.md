@@ -10,6 +10,8 @@
 
 
 *Startup Links*
-(https://capitaldeventure-three.vercel.app/#contact)
+[CdV](https://capitaldeventure-three.vercel.app/#contact)
 
-(https://axion-opal.vercel.app)
+[Axion](https://axion-opal.vercel.app)
+
+[amaze portal](https://portal.amazeconsortium.org)
