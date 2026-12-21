@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:D4AF37&height=200&section=header&text=Farhan%20Sadid%20Zihan&fontColor=FFFFFF&fontSize=46&fontAlignY=36" width="100%" alt="Farhan Sadid Zihan" />
 
-### Research · Code · Startups · University · Opportunities
-
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-000000?style=for-the-badge&logo=googlescholar&logoColor=D4AF37)](https://scholar.google.com/citations?user=U_pczgQAAAAJ&hl=en)
 [![Academia.edu](https://img.shields.io/badge/Academia.edu-000000?style=for-the-badge&logo=academia&logoColor=D4AF37)](https://independent.academia.edu/FarhanSadidZihan)
 [![SSRN](https://img.shields.io/badge/SSRN-000000?style=for-the-badge&logo=ssrn&logoColor=D4AF37)](https://ssrn.com/author=11024129)
