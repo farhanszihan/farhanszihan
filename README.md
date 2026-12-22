@@ -86,6 +86,7 @@
 <summary><b>🎓 Scholarships</b></summary>
 <br>
 
+- [Watson Impact Fellowships](https://watson.is/impact-fellowships/)
 - [Global Scholarships (full-funding bachelor’s)](https://globalscholarships.com/scholarship-search/bachelors/full-funding/)
 - [Scholarship Union](https://scholarshipunion.com/)
 - [Bright Scholarship](https://brightscholarship.com/)
